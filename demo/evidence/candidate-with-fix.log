@@ -1,0 +1,25 @@
+Separate local control · Linux x86-64 in Docker · bash demo/replay.sh
+Monolog befe34f498b042911f388b63bf75131cd3ecbce4 · identical ZIP to both proposed merge attempts
+Consumer bad7fcbb2a9f50148672b0ddfdecdf69713bdcab with only Handler/RotatingFileHandlerTrait.php
+replaced by the version from 137399d70ad4bbeed37514b71b12a1214332176c
+vendor/bin/phpunit --filter testWritesToTheDatedFile$ Tests/Handler/RotatingFileHandlerTest.php
+
+Fourth attempt from setup through the JUnit result
+| 8.4.28 Linux x86_64
+| Composer could not detect the root package (lephare/import) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Composer version 2.11.3 2026-11-24 10:14:18
+| PHP version 8.4.28 (/usr/local/bin/php)
+| Run the "diagnose" command to get more detailed diagnostics output.
+| 2d54e8c95cc562f2d042b6b2ad1ace449dbe281964fc6c96f6ee4b00e0f290ba  Tests/Handler/RotatingFileHandlerTest.php
+| 1ef2d11e783edb917ab25b329b72d32ef623afce1bd1687cbda1878691bcbbf1  Handler/RotatingFileHandlerTrait.php
+| 6b00f501136a50a4d2fd37b3343f167185fa5afa0361d65b126f4378279ef4b1  vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php
+COMMITKIN_PACKAGE {"artifact":"8da9971cc55936b800a2ccc3a942b9f5d37b7fbbc506e01cb78c62178e1c438d","installed":"8da9971cc55936b800a2ccc3a942b9f5d37b7fbbc506e01cb78c62178e1c438d","selected_version":"3.12.1","dependencies":"b9f0b0df3f598085ffc6a2f52f6e68f77c9885cacd31bfd0ee8744b867001daa"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+|
+| .                                                                   1 / 1 (100%)
+|
+| Time: 00:00.030, Memory: 6.00 MB
+|
+| OK (1 test, 2 assertions)
+COMMITKIN_RESULTS {"passed":1,"failures":[]}

@@ -1,0 +1,97 @@
+Production Commitkin App 2043789 · Linux x86-64
+https://github.com/commitkin/demo-monolog/pull/1/checks?check_run_id=151306426924
+https://github.com/commitkin/demo-lephare-import/actions/runs/49184988706/job/151306439684
+Execution 01a271f1-5c31-7736-a8ff-efde2b360404
+Parent f38ca40c95f2d01302375b0f592a44bb09c07418 · Monolog 6583ea310d1489dafc8dd217e758ea454f81bd83
+Head 6471b328f8f932492020830e7344dc33dfc74656 · Monolog befe34f498b042911f388b63bf75131cd3ecbce4
+Proposed merge 2487f40530151e8baf1f75fc288ee2ca1d2e1840 · same tree as head
+Consumer bad7fcbb2a9f50148672b0ddfdecdf69713bdcab · Import 8cf6fb8cf15e7dd6e66b0102aa5f008ba64d25a7
+Test added with #47, copied unchanged from 137399d70ad4bbeed37514b71b12a1214332176c
+vendor/bin/phpunit --filter testWritesToTheDatedFile$ Tests/Handler/RotatingFileHandlerTest.php
+
+Workflow excerpts in order from setup to the JUnit result, timestamps removed.
+Both source builds use the locked 3.12.1 version label. The ZIP hashes identify each build.
+
+Base
+| 8.4.28 Linux x86_64
+| Composer could not detect the root package (lephare/import) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Composer version 2.11.3 2026-11-24 10:14:18
+| PHP version 8.4.28 (/usr/local/bin/php)
+| Run the "diagnose" command to get more detailed diagnostics output.
+| 2d54e8c95cc562f2d042b6b2ad1ace449dbe281964fc6c96f6ee4b00e0f290ba  Tests/Handler/RotatingFileHandlerTest.php
+| 2735cfd2f0ce528eee3567edd00da64265f7ed0e7b20fcf6213e1c1c68c5fccc  Handler/RotatingFileHandlerTrait.php
+| 27eda2ab214f8d188971c56bef1b3a848f96eae6cb50752dc47601df10b6d1c0  vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php
+COMMITKIN_PACKAGE {"artifact":"82fdf144a28800a5b03fe3359a52186f830ae801424b23a21e79fabfed7635ae","installed":"82fdf144a28800a5b03fe3359a52186f830ae801424b23a21e79fabfed7635ae","selected_version":"3.12.1","dependencies":"b9f0b0df3f598085ffc6a2f52f6e68f77c9885cacd31bfd0ee8744b867001daa"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+|
+| .                                                                   1 / 1 (100%)
+|
+| Time: 00:00.007, Memory: 6.00 MB
+|
+| OK (1 test, 2 assertions)
+COMMITKIN_RESULTS {"passed":1,"failures":[]}
+
+Proposed merge
+| 8.4.28 Linux x86_64
+| Composer could not detect the root package (lephare/import) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Composer version 2.11.3 2026-11-24 10:14:18
+| PHP version 8.4.28 (/usr/local/bin/php)
+| Run the "diagnose" command to get more detailed diagnostics output.
+| 2d54e8c95cc562f2d042b6b2ad1ace449dbe281964fc6c96f6ee4b00e0f290ba  Tests/Handler/RotatingFileHandlerTest.php
+| 2735cfd2f0ce528eee3567edd00da64265f7ed0e7b20fcf6213e1c1c68c5fccc  Handler/RotatingFileHandlerTrait.php
+| 6b00f501136a50a4d2fd37b3343f167185fa5afa0361d65b126f4378279ef4b1  vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php
+COMMITKIN_PACKAGE {"artifact":"8da9971cc55936b800a2ccc3a942b9f5d37b7fbbc506e01cb78c62178e1c438d","installed":"8da9971cc55936b800a2ccc3a942b9f5d37b7fbbc506e01cb78c62178e1c438d","selected_version":"3.12.1","dependencies":"b9f0b0df3f598085ffc6a2f52f6e68f77c9885cacd31bfd0ee8744b867001daa"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+|
+| E                                                                   1 / 1 (100%)
+|
+| Time: 00:00.011, Memory: 6.00 MB
+|
+| There was 1 error:
+|
+| 1) LePhare\Import\Tests\Handler\RotatingFileHandlerTest::testWritesToTheDatedFile
+| Error: Typed property Monolog\Handler\RotatingFileHandler::$nextRotation must not be accessed before initialization
+|
+| /work/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php:109
+| /work/vendor/monolog/monolog/src/Monolog/Handler/AbstractProcessingHandler.php:44
+| /work/vendor/monolog/monolog/src/Monolog/Logger.php:399
+| /work/vendor/monolog/monolog/src/Monolog/Logger.php:615
+| /work/Tests/Handler/RotatingFileHandlerTest.php:35
+|
+| ERRORS!
+| Tests: 1, Assertions: 0, Errors: 1.
+COMMITKIN_RESULTS {"passed":0,"failures":["LePhare\\Import\\Tests\\Handler\\RotatingFileHandlerTest::testWritesToTheDatedFile LePhare\\Import\\Tests\\Handler\\RotatingFileHandlerTest::testWritesToTheDatedFile\nError: Typed property Monolog\\Handler\\RotatingFileHandler::$nextRotation must not be accessed before initialization\n\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Handler\/RotatingFileHandler.php:109\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Handler\/AbstractProcessingHandler.php:44\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Logger.php:399\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Logger.php:615\n\/work\/Tests\/Handler\/RotatingFileHandlerTest.php:35"]}
+
+Proposed merge retry
+| 8.4.28 Linux x86_64
+| Composer could not detect the root package (lephare/import) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Composer version 2.11.3 2026-11-24 10:14:18
+| PHP version 8.4.28 (/usr/local/bin/php)
+| Run the "diagnose" command to get more detailed diagnostics output.
+| 2d54e8c95cc562f2d042b6b2ad1ace449dbe281964fc6c96f6ee4b00e0f290ba  Tests/Handler/RotatingFileHandlerTest.php
+| 2735cfd2f0ce528eee3567edd00da64265f7ed0e7b20fcf6213e1c1c68c5fccc  Handler/RotatingFileHandlerTrait.php
+| 6b00f501136a50a4d2fd37b3343f167185fa5afa0361d65b126f4378279ef4b1  vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php
+COMMITKIN_PACKAGE {"artifact":"8da9971cc55936b800a2ccc3a942b9f5d37b7fbbc506e01cb78c62178e1c438d","installed":"8da9971cc55936b800a2ccc3a942b9f5d37b7fbbc506e01cb78c62178e1c438d","selected_version":"3.12.1","dependencies":"b9f0b0df3f598085ffc6a2f52f6e68f77c9885cacd31bfd0ee8744b867001daa"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+|
+| E                                                                   1 / 1 (100%)
+|
+| Time: 00:00.011, Memory: 6.00 MB
+|
+| There was 1 error:
+|
+| 1) LePhare\Import\Tests\Handler\RotatingFileHandlerTest::testWritesToTheDatedFile
+| Error: Typed property Monolog\Handler\RotatingFileHandler::$nextRotation must not be accessed before initialization
+|
+| /work/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php:109
+| /work/vendor/monolog/monolog/src/Monolog/Handler/AbstractProcessingHandler.php:44
+| /work/vendor/monolog/monolog/src/Monolog/Logger.php:399
+| /work/vendor/monolog/monolog/src/Monolog/Logger.php:615
+| /work/Tests/Handler/RotatingFileHandlerTest.php:35
+|
+| ERRORS!
+| Tests: 1, Assertions: 0, Errors: 1.
+COMMITKIN_RESULTS {"passed":0,"failures":["LePhare\\Import\\Tests\\Handler\\RotatingFileHandlerTest::testWritesToTheDatedFile LePhare\\Import\\Tests\\Handler\\RotatingFileHandlerTest::testWritesToTheDatedFile\nError: Typed property Monolog\\Handler\\RotatingFileHandler::$nextRotation must not be accessed before initialization\n\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Handler\/RotatingFileHandler.php:109\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Handler\/AbstractProcessingHandler.php:44\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Logger.php:399\n\/work\/vendor\/monolog\/monolog\/src\/Monolog\/Logger.php:615\n\/work\/Tests\/Handler\/RotatingFileHandlerTest.php:35"]}
