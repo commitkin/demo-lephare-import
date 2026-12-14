@@ -1,0 +1,77 @@
+{
+    "name": "lephare/import",
+    "description": "Import CSV/XLS files",
+    "keywords": [
+        "import",
+        "csv",
+        "xls",
+        "excel",
+        "database"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Le Phare",
+            "homepage": "https://www.lephare.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4|^8.0",
+        "doctrine/collections": "^1.6|^2.0",
+        "doctrine/dbal": "^2.13|^3.0|^4.0",
+        "monolog/monolog": "^2.0|^3.0",
+        "neitanod/forceutf8": "^2.0.4",
+        "psr/log": "^1.0|^2.0|^3.0",
+        "symfony/config": "^5.4|^6.0|^7.0|^8.0",
+        "symfony/event-dispatcher": "^5.4|^6.0|^7.0|^8.0",
+        "symfony/finder": "^5.4|^6.0|^7.0|^8.0",
+        "symfony/string": "^5.4|^6.0|^7.0|^8.0",
+        "symfony/translation-contracts": "^1|^2|^3"
+    },
+    "autoload": {
+        "psr-4": {
+            "LePhare\\Import\\": ""
+        },
+        "exclude-from-classmap": [
+            "/Tests/"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "2.0-dev"
+        }
+    },
+    "require-dev": {
+        "behat/transliterator": "^1.5",
+        "friendsofphp/php-cs-fixer": "^3.3",
+        "jangregor/phpstan-prophecy": "^1.0",
+        "php-mock/php-mock-prophecy": "^0.1.1",
+        "phpoffice/phpspreadsheet": "^1.19",
+        "phpspec/prophecy": "^1.10",
+        "phpspec/prophecy-phpunit": "^2.2",
+        "phpstan/extension-installer": "^1.1",
+        "phpstan/phpstan": "^1.4",
+        "phpunit/phpunit": "^9.6",
+        "symfony/phpunit-bridge": "^5.4|^6.0|^7.0|^8.0"
+    },
+    "scripts": {
+        "analyse": "./vendor/bin/phpstan analyse --no-progress",
+        "lint": "@lint:fix --dry-run",
+        "lint:ci": "@lint:fix --using-cache=no --dry-run",
+        "lint:fix": "./vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.dist.php",
+        "test:ci": "@test --colors=never --coverage-text",
+        "test": "./vendor/bin/phpunit"
+    },
+    "suggest": {
+        "phpoffice/phpspreadsheet": "Import XLS files"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
